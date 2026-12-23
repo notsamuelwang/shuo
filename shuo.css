@@ -85,7 +85,7 @@ progress::-moz-progress-bar{background:#eb6439;border-radius:10px}
 details{text-align:left;padding:5px 3px 4px}
 summary{display:flex;justify-content:space-between;align-items:center;list-style:none;font-weight:680;font-size:15px;min-height:50px;color:#4a545f}
 summary::-webkit-details-marker{display:none}
-details[open] summary svg{transform:rotate(180deg)}
+details[open]>summary svg{transform:rotate(180deg)}
 .example{border-top:1px solid var(--border);padding:14px 0}
 .example p{margin-top:2px}
 .back .actions{position:sticky;bottom:0;padding:14px 0;background:#fff;border-top:1px solid var(--border)}
@@ -284,3 +284,21 @@ details.compare .example .square{flex-shrink:0}
 details.compare .example strong{line-height:1.5}
 details.compare>p{font-size:14px;line-height:1.5}
 details.compare+.compare,details.compare+details{border-top:1px solid var(--border)}
+
+.coach h3{line-height:1.4;font-size:17px}
+.coach h3 svg{vertical-align:-3px}
+.coach>p,.exampleNote>p,.patterns>p{font-size:15px;line-height:1.52;color:#464b51;margin-top:7px}
+.note.coach .example,.exampleNote .example{padding:12px 0 0;margin-top:12px}
+.coach .example svg{color:inherit;margin-right:0}
+.coach .example .square,.exampleNote .square{background:#fff;color:var(--teal)}
+.patterns h3{font-size:16px;color:var(--teal);line-height:1.4}
+.patterns>p{margin-bottom:16px}
+.patternExample{border-top:1px solid var(--border);padding:12px 0}
+.patternExample>.example{border:0;padding:0}
+.patternExample strong,.coach .example strong{line-height:1.5;font-size:16px}
+.exampleNote{padding:0;margin-top:5px}
+.exampleNote>summary{gap:10px;min-height:44px;color:var(--teal);line-height:1.4;padding:5px 0;font-size:15px}
+.exampleNote>summary svg,.explain .square{flex-shrink:0}
+.exampleNote[open]{padding:6px 12px 14px;background:#f3f8f5;border-radius:14px}
+.exampleNote>p{margin-top:1px}
+details.compare .useCase{color:#535b65}
