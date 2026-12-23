@@ -132,6 +132,7 @@ body:has(dialog[open]){overflow:hidden}
 .sheet progress{margin-top:16px}
 .setting,.choice{padding:15px 0;flex-direction:row;align-items:center;justify-content:space-between;gap:12px;font-size:16px}
 .choice.active{color:var(--orange)}
+.topicFox+span{flex:1}
 .sub{margin:26px 0 5px}
 .detail{text-align:center}
 select{appearance:none;border:none;border-radius:12px;padding:8px 36px 8px 15px;background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M3 6l5 5 5-5' stroke='%235b6574' stroke-width='2' fill='none'/%3E%3C/svg%3E") no-repeat right 12px center}
@@ -260,3 +261,26 @@ h1 .copy svg{width:18px;height:18px}
 [data-offline].ready{color:var(--teal)}
 .downloadRow .ready{background:#e7f3ec}
 @media(max-width:420px){.under{gap:4px;font-size:12px;margin:9px 0 0}.under button{font-size:12px}.under button svg{display:none}}
+
+#voice{max-width:53%;min-width:0;text-overflow:ellipsis}
+#speech-prefs{margin-top:10px}
+#speech-prefs[hidden]{display:none}
+#speech-prefs .setting{padding-bottom:0}
+#speech-prefs .muted{margin-top:6px}
+[data-act="preview"]{margin-top:14px}
+.toneHint{font-size:13px;color:var(--muted);margin:-8px auto 12px}
+.toneSection{margin:14px 0 6px}
+.toneSection h3{font-size:14px;color:var(--muted)}
+.toneList{display:flex;flex-wrap:wrap;gap:7px;margin:7px 0}
+.toneList button{display:flex;align-items:center;gap:6px;min-height:44px;padding:8px 13px;border-radius:24px;color:#a23917;background:var(--tint);font-weight:700}
+.toneSection .muted{margin:0;font-size:13px}
+.compare .example .usage{color:var(--ink);margin-top:6px;font-size:14px}
+details.compare{margin-top:10px}
+details.compare summary{color:var(--teal);font-weight:750}
+details.compare h3{font-size:15px;color:var(--ink);margin:8px 0}
+details.compare[open]{padding-bottom:12px}
+details.compare .example{align-items:flex-start;gap:10px}
+details.compare .example .square{flex-shrink:0}
+details.compare .example strong{line-height:1.5}
+details.compare>p{font-size:14px;line-height:1.5}
+details.compare+.compare,details.compare+details{border-top:1px solid var(--border)}

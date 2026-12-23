@@ -1,3 +1,8 @@
+Audio-CMN (https://github.com/hugolpz/audio-cmn/) (CCBYSA-4.0, 2015), Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez.
+https://creativecommons.org/licenses/by-sa/4.0/
+tones.bin contains selected unmodified MP3 files from the 64k/syllabs and 64k/hsk sets at revision 3b48e380c5eb5d23c1d3d815d52c182a812c81c8.
+The app skips quiet padding and adds pauses at playback. Recordings and their arrangement are available under CC BY-SA 4.0.
+
 @fontsource-variable/dm-sans 5.3.1
 
 Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts) DMSans-Italic[opsz,wght].ttf: Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
