@@ -1,4 +1,4 @@
-const BUILD="7e6547ecbb73f35b",ASSETS=["index.html","start.html","study.js","shuo.css","recover.js","app.webmanifest","panda.svg","logo.svg","icon-192.png","icon-512.png","ext.woff2","latin.woff2","sql.wasm","import.js","google.js","licenses.txt"];
+const BUILD="56d049ab22d21958",ASSETS=["index.html","start.html","study.js","shuo.css","recover.js","app.webmanifest","panda.svg","logo.svg","icon-192.png","icon-512.png","ext.woff2","latin.woff2","sql.wasm","import.js","google.js","licenses.txt"];
 // Cache only the listed public app files. Never intercept authentication or other sites.
 const scope=self.registration.scope
 const prefix='shuo-pages:'+scope+':'

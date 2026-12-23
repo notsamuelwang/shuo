@@ -74,8 +74,10 @@ progress::-moz-progress-bar{background:#eb6439;border-radius:10px}
 .answer{margin:16px 0 auto}
 .translation{font-size:18px;margin-bottom:6px;color:#5f6772}
 .answer h1{color:#222c3d;font-size:clamp(29px,4vw,37px);letter-spacing:-.03em;line-height:1.35}
-.gloss{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 19px;margin:24px 0}
-.gloss span{text-align:center;font-size:15px}
+.gloss{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 19px;margin:20px 0 8px}
+.gloss button{flex-direction:column;gap:1px;min-width:32px;min-height:44px;font-size:15px;overflow-wrap:anywhere;border-radius:8px}
+.gloss b{border-bottom:1px dotted #77a897}
+.wordHint{color:var(--muted);font-size:13px}
 .gloss small{font-size:13px}
 .note{background:#f9f6ec;padding:18px 20px;border-radius:17px;text-align:left;margin-top:15px}
 .note svg{color:#bc6518;margin-right:3px}
@@ -210,8 +212,29 @@ input[type=checkbox]{width:22px;height:22px;accent-color:var(--orange)}
 .cloud{background:#f6f7f4;border-radius:18px;padding:16px;margin:5px 0 12px}
 .cloud h3{font-size:16px;overflow-wrap:anywhere}
 .cloud .muted{margin:6px 0 0;font-size:14px}
-.copy,.phraseActions{display:flex;align-items:center}
-.copy{border-radius:32px;min-height:44px;font-size:14px;color:var(--teal);gap:6px;padding:0 10px;background:#e7f3ec}
+.token{display:inline;color:inherit;font:inherit;letter-spacing:inherit;line-height:inherit;border-radius:5px}
+[data-act="word"]{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;touch-action:manipulation}
+[data-act="word"]:active{color:var(--teal);background:#e7f3ec}
+.ending{white-space:nowrap}
+.ending .token{white-space:normal}
+.copy{position:relative;display:inline-flex;vertical-align:middle;width:24px;height:24px;border-radius:6px;margin-left:4px;color:#64716f;line-height:1}
+.copy::after{content:"";position:absolute;inset:-7px -7px -7px -3px}
+h1 .copy{width:29px;height:32px;margin-top:-.18em}
+h1 .copy svg{width:18px;height:18px}
+.copy:active{background:#e7f3ec;color:var(--teal)}
+@media(hover:hover){[data-act="word"]:hover,.copy:hover{background:#e7f3ec;color:var(--teal)}}
+#word-sheet{max-width:460px;text-align:left}
+#word-sheet .sheethead{padding-bottom:6px}
+#word-heading{font-size:26px;line-height:1.22}
+.definition{color:var(--teal);font-size:17px;font-weight:660}
+.wordNote{margin:16px 0;padding:16px;border-radius:16px;background:#f9f6ec}
+.wordNote p{margin-top:6px}
+#word-sheet .example{padding:14px 0}
+#word-sheet .wordTerm{color:var(--teal);font-size:14px;font-weight:700;margin:0 0 4px}
+#word-sheet .example strong{font-size:17px}
+#word-sheet .example .square,.compare .example .square{background:#e7f3ec;color:var(--teal)}
+#word-sheet .example>div,.explain .example>div{min-width:0;overflow-wrap:anywhere}
+@media(max-width:720px){#word-sheet{max-width:none}}
 .copyText{width:100%;min-height:8rem;font:inherit;margin-top:14px}
 .compare{margin-top:18px;text-align:left}
 .compare h3,.hint{color:var(--teal)}
@@ -219,8 +242,6 @@ input[type=checkbox]{width:22px;height:22px;accent-color:var(--orange)}
 .compare .example strong{font-size:17px;overflow-wrap:anywhere}
 .compare h3+.example{border:0;padding:9px 0 5px}
 .compare .example>div:first-child{min-width:0}
-.compare .square{color:var(--teal)}
-.compare .square:first-child{background:#e7f3ec}
 @media(max-width:360px){.sounds{gap:5px}.speaker{padding-inline:12px}.speed{padding-inline:9px}}
 .downloads{background:#fff;border:1px solid var(--border);border-radius:20px;padding:16px 18px;margin:0 0 18px;box-shadow:var(--shadow)}
 .downloads h2{font-size:18px;margin-bottom:2px}
