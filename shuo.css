@@ -297,7 +297,12 @@ details.compare{margin-top:0}
 .volumePrefs button.wide{margin-top:10px}
 #speech-prefs .volumeRow{margin-top:8px}
 @media(max-width:355px){.volumeRow{gap:5px;font-size:13px;grid-template-columns:auto minmax(45px,1fr) 45px}}
-details.compare summary{color:var(--teal);font-weight:750}
+details.compare summary{color:var(--teal);font-weight:750;gap:8px;padding:7px 0}
+details.compare summary small{font-size:14px;font-weight:600;color:var(--muted);overflow-wrap:anywhere}
+details.compare summary svg{flex-shrink:0}
+details.compare summary+.example{border-top:0;padding-top:6px}
+details.compare .example+h3{border-top:1px solid var(--border);padding-top:12px}
+#word-sheet .exampleNote{margin-top:12px}
 details.compare h3{font-size:15px;color:var(--ink);margin:8px 0}
 details.compare[open]{padding-bottom:12px}
 details.compare .example{align-items:flex-start;gap:10px}
