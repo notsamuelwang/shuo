@@ -213,3 +213,6 @@ input[type=checkbox]{width:22px;height:22px;accent-color:var(--orange)}
 .migration,.extraDeck{display:flex;justify-content:space-between;gap:10px;padding:13px 16px;border-radius:16px;width:100%;text-align:left;color:#16614f;background:#e7f3ec;font-size:14px;margin-bottom:18px}
 @media(max-width:850px){.bar{padding-inline:16px}.tools{gap:7px}.streak span{display:none}nav button{padding-inline:12px}}
 @media(max-width:360px){.tools{gap:3px}.syncBadge{padding:6px 9px}.brand{font-size:22px}}
+
+[data-offline]{color:#197361;font-weight:660}
+@media(max-width:420px){.under{gap:4px;font-size:12px;margin:9px 0 0}.under button{font-size:12px}.under button svg{display:none}}
