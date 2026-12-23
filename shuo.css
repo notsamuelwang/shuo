@@ -77,7 +77,6 @@ progress::-moz-progress-bar{background:#eb6439;border-radius:10px}
 .gloss{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 19px;margin:20px 0 8px}
 .gloss button{flex-direction:column;gap:1px;min-width:32px;min-height:44px;font-size:15px;overflow-wrap:anywhere;border-radius:8px}
 .gloss b{border-bottom:1px dotted #77a897}
-.wordHint{color:var(--muted);font-size:13px}
 .gloss small{font-size:13px}
 .note{background:#f9f6ec;padding:18px 20px;border-radius:17px;text-align:left;margin-top:15px}
 .note svg{color:#bc6518;margin-right:3px}
@@ -85,7 +84,7 @@ progress::-moz-progress-bar{background:#eb6439;border-radius:10px}
 details{text-align:left;padding:5px 3px 4px}
 summary{display:flex;justify-content:space-between;align-items:center;list-style:none;font-weight:680;font-size:15px;min-height:50px;color:#4a545f}
 summary::-webkit-details-marker{display:none}
-details[open]>summary svg{transform:rotate(180deg)}
+details[open]>summary svg:last-child{transform:rotate(180deg)}
 .example{border-top:1px solid var(--border);padding:14px 0}
 .example p{margin-top:2px}
 .back .actions{position:sticky;bottom:0;padding:14px 0;background:#fff;border-top:1px solid var(--border)}
@@ -237,7 +236,7 @@ h1 .copy svg{width:18px;height:18px}
 #word-sheet .example>div,.explain .example>div{min-width:0;overflow-wrap:anywhere}
 @media(max-width:720px){#word-sheet{max-width:none}}
 .copyText{width:100%;min-height:8rem;font:inherit;margin-top:14px}
-.compare{margin-top:18px;text-align:left}
+.compare{text-align:left}
 .compare h3,.hint{color:var(--teal)}
 .compare>p{margin:5px 0 12px;font-size:15px}
 .compare .example strong{font-size:17px;overflow-wrap:anywhere}
@@ -262,7 +261,7 @@ h1 .copy svg{width:18px;height:18px}
 .downloadRow .ready{background:#e7f3ec}
 @media(max-width:420px){.under{gap:4px;font-size:12px;margin:9px 0 0}.under button{font-size:12px}.under button svg{display:none}}
 
-#voice{max-width:53%;min-width:0;text-overflow:ellipsis}
+#voice{max-width:53%;min-width:0;text-overflow:ellipsis;font-size:16px}
 #speech-prefs{margin-top:10px}
 #speech-prefs[hidden]{display:none}
 #speech-prefs .setting{padding-bottom:0}
@@ -275,7 +274,25 @@ h1 .copy svg{width:18px;height:18px}
 .toneList button{display:flex;align-items:center;gap:6px;min-height:44px;padding:8px 13px;border-radius:24px;color:#a23917;background:var(--tint);font-weight:700}
 .toneSection .muted{margin:0;font-size:13px}
 .compare .example .usage{color:var(--ink);margin-top:6px;font-size:14px}
-details.compare{margin-top:10px}
+details.compare{margin-top:0}
+.breakdown{margin-top:7px;border-bottom:1px solid var(--border)}
+.breakdown .gloss{margin:5px 0 13px}
+.volumeRow{display:grid;grid-template-columns:auto minmax(60px,1fr) 54px;align-items:center;gap:10px;min-height:44px;font-size:14px;font-weight:650}
+.volumeRow input{display:block;height:44px;min-width:0;width:100%;margin:0;accent-color:var(--orange);cursor:pointer;touch-action:pan-y}
+.volumeRow button{font-size:14px;font-variant-numeric:tabular-nums;color:var(--teal);min-height:44px}
+.volumeBox{width:min(100%,340px);margin:-14px auto 4px;text-align:center;padding:0}
+.volumeBox>summary{justify-content:center;min-height:40px;gap:6px;font-size:13px;font-weight:600;color:#606970}
+.volumeBox[open]{padding:0 12px 12px;background:#f8f8f6;border-radius:16px}
+.volumeBox[open]>summary{color:var(--teal)}
+.volumeBox small{display:block;font-size:13px;margin-top:5px}
+.volumeBox .playClips{min-height:44px;font-size:14px;color:var(--teal)}
+.toneHint+.volumeBox,.listening .volumeBox{margin-top:0}
+.volumePrefs{border-block:1px solid var(--border);padding:14px 0}
+.volumePrefs h3{font-size:16px}
+.sheet .volumePrefs .muted{margin:0 0 6px}
+.volumePrefs button.wide{margin-top:10px}
+#speech-prefs .volumeRow{margin-top:8px}
+@media(max-width:355px){.volumeRow{gap:5px;font-size:13px;grid-template-columns:auto minmax(45px,1fr) 45px}}
 details.compare summary{color:var(--teal);font-weight:750}
 details.compare h3{font-size:15px;color:var(--ink);margin:8px 0}
 details.compare[open]{padding-bottom:12px}
@@ -301,4 +318,3 @@ details.compare+.compare,details.compare+details{border-top:1px solid var(--bord
 .exampleNote>summary svg,.explain .square{flex-shrink:0}
 .exampleNote[open]{padding:6px 12px 14px;background:#f3f8f5;border-radius:14px}
 .exampleNote>p{margin-top:1px}
-details.compare .useCase{color:#535b65}
