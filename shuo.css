@@ -318,3 +318,36 @@ details.compare+.compare,details.compare+details{border-top:1px solid var(--bord
 .exampleNote>summary svg,.explain .square{flex-shrink:0}
 .exampleNote[open]{padding:6px 12px 14px;background:#f3f8f5;border-radius:14px}
 .exampleNote>p{margin-top:1px}
+
+/* A learner opens this section to test a specific wording. */
+.sayAlso{padding-top:4px}
+.sayAlso>summary{color:var(--teal);font-weight:750}
+.sayAlso>summary svg{flex-shrink:0}
+.sayAlso+details{border-top:1px solid var(--border)}
+.sayAlso[open]{padding-bottom:14px}
+.sayBody,.sayLine>div{min-width:0;overflow-wrap:anywhere}
+.sayEntry{padding:6px 0 14px}
+.sayEntry+.sayEntry{padding-top:14px;border-top:1px solid var(--border)}
+.verdict{display:inline-block;padding:4px 10px;border-radius:14px;font-size:13px;line-height:1.35;font-weight:720}
+.verdict.vN{color:#10624e;background:#e2f4ed}
+.verdict.vM{color:#744c0b;background:#fff0d0}
+.verdict.vO{color:#9c342e;background:#ffe7e5}
+.sayLine,.exchangeTop{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.sayLine{margin:8px 0 0;line-height:1.4}
+.sayLine strong{font-size:17px;line-height:1.5}
+.sayLine [lang="zh-Hans"]{font-size:16px;color:#49586b;letter-spacing:.04em;margin-top:2px}
+.sayLine small{color:#596774;margin-top:3px;font-size:14px}
+.sayLine .square{flex:none;min-width:40px;min-height:40px;color:var(--teal);background:#e7f3ec}
+.sayLine .square.playing{background:var(--teal);color:white}
+.sayEntry p,.sayNote{margin:8px 0 0;font-size:15px;color:#394454;line-height:1.48}
+.sayBody>.toneList{margin:0 0 14px;justify-content:flex-start}
+.sayBody>.sayNote{margin:0 0 14px}
+.exchange{padding:10px 13px 14px;background:#f4f7f6;border-radius:16px}
+.exchangeTop{align-items:center}
+.exchangeTop h3{font-size:14px;letter-spacing:0;line-height:1.35}
+.exchangeTop button{flex-shrink:0;min-height:42px;color:var(--teal);font-weight:700;font-size:14px;gap:6px}
+.exchange .square{background:white}
+.exchange .sayLine{margin-top:2px}
+.exchange .sayLine+.sayLine{margin-top:12px;padding-top:12px;border-top:1px solid #dce5e1}
+.exchange+.sayNote{margin:14px 0 6px}
+.explain:has(>.sayAlso[open])>.coach .example{display:none}
