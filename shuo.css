@@ -331,7 +331,12 @@ details.compare+.compare,details.compare+details{border-top:1px solid var(--bord
 .verdict{display:inline-block;padding:4px 10px;border-radius:14px;font-size:13px;line-height:1.35;font-weight:720}
 .verdict.vN{color:#10624e;background:#e2f4ed}
 .verdict.vM{color:#744c0b;background:#fff0d0}
-.verdict.vO{color:#9c342e;background:#ffe7e5}
+.verdict.vO{color:#854017;background:#ffead6}
+.verdict.vI{color:#9c2430;background:#ffe2e6}
+.sayEntry .closest{display:inline-block;margin:4px 0 0 8px;color:var(--teal);font-weight:650}
+.exchange+.exchange{margin-top:12px}
+details.compare .hanzi{font-size:16px;line-height:1.5;color:#49586b;letter-spacing:.04em;margin:2px 0}
+details.compare .example>div{min-width:0;overflow-wrap:anywhere}
 .sayLine,.exchangeTop{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
 .sayLine{margin:8px 0 0;line-height:1.4}
 .sayLine strong{font-size:17px;line-height:1.5}
