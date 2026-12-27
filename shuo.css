@@ -323,6 +323,9 @@ details.compare+.compare,details.compare+details{border-top:1px solid var(--bord
 .sayAlso{padding-top:4px}
 .sayAlso>summary{color:var(--teal);font-weight:750}
 .sayAlso>summary svg{flex-shrink:0}
+.sayAlso>summary small{display:block;margin-top:4px;color:#50636b;font-size:14px;font-weight:550;line-height:1.45}
+.sayAlso[open]>summary small{display:none}
+details.mixed summary small{display:block;margin-top:3px}
 .sayAlso+details{border-top:1px solid var(--border)}
 .sayAlso[open]{padding-bottom:14px}
 .sayBody,.sayLine>div{min-width:0;overflow-wrap:anywhere}
