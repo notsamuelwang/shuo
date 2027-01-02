@@ -246,6 +246,14 @@ h1 .copy svg{width:18px;height:18px}
 .compare h3+.example{border:0;padding:9px 0 5px}
 .compare .example>div:first-child{min-width:0}
 @media(max-width:360px){.sounds{gap:5px}.speaker{padding-inline:12px}.speed{padding-inline:9px}}
+.guideLink{display:flex;justify-content:flex-start;align-items:center;width:100%;margin:-8px 0 16px;gap:12px;padding:13px 15px;border-radius:16px;background:#e6f4ee;color:var(--teal);font-size:16px;text-align:left;font-weight:720}
+.guideLink span{flex:1}
+.guideLink small{display:block;color:#42635b;font-size:13px;font-weight:500;line-height:1.35;margin-top:3px}
+.guide .compare[open]>summary{margin-bottom:5px}
+.guide details.compare>h3{margin-top:15px}
+.guide .example+p,.guide details.compare>p{color:#49586b;margin:0 0 8px}
+.guide .example{padding:10px 0}
+.example .verdict{display:table;margin-bottom:5px}
 .downloads{background:#fff;border:1px solid var(--border);border-radius:20px;padding:16px 18px;margin:0 0 18px;box-shadow:var(--shadow)}
 .downloads h2{font-size:18px;margin-bottom:2px}
 .downloadRow{padding:13px 0;border-bottom:1px solid var(--border)}
